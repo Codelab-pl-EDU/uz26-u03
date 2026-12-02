@@ -10,6 +10,12 @@ You draw the Hertzsprung–Russell diagram from a catalogue of stars. Every star
 
 That moment — when a bad plot becomes a good one because of a scale — is the project. The program does not change, only the arithmetic of one function.
 
+## What It Will Look Like
+
+![Hertzsprung-Russell diagram](example.png)
+
+*The picture below is one possible result: the same stars plotted in logarithms. The diagonal band is the main sequence, the group above it are giants, and the few points below are white dwarfs.*
+
 ## Why This Project Is Yours
 
 You proposed this diagram yourself, and you wrote that you are interested in stellar evolution, star classification, the evolution of galaxies and exoplanets. This is the plot that started stellar astrophysics: it is how astronomers separated dwarfs from giants before they knew what fusion was. You also make music and study linguistics, which is why the extra challenge asks you to treat spectral classes as an alphabet.
